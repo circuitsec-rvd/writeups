@@ -1,0 +1,6 @@
+# Security Write-ups
+
+A collection of security write-ups showcasing my learning methodology, technical reasoning, evidence triage, and decision-making process across offensive security and incident response labs.
+
+## TryHackMe — Advent of Cyber 2026
+* [Day 00 — Snow Trail (Phishing Triage, Digital Forensics & IoT Containment)](./tryhackme/advent-of-cyber-2026/day-00-snow-trail/)
