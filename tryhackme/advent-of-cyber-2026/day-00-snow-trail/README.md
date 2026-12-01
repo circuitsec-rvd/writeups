@@ -35,12 +35,12 @@ In the second stage, the official assistant sent a filtering command (`grep`) pa
 **Clue 3: Recovering the Suspect Profile (Laptop)**
 In the third task (`Task 3: Recover browser profile`), the instructions stated that a computer damaged during the attack inside the meeting room could not be moved and required a portable, battery-powered computer to connect to the damaged machine and recover the intruder's profile. I picked up the **Laptop**, connected it to the damaged workstation in the meeting room, and ran the *Recovery* module. The procedure restored `evidence_alias.txt` (Case ID `BR-2047`, dated `01-12-2026`, recovered by Forensics Unit 7), revealing the suspect's alias: **GBies**.
 
-![Recovering evidence_alias.txt on the Laptop](./assets/evidence_alias.jpg)
+![Recovering evidence_alias.txt on the Laptop](./assets/evidence_alias.png)
 
 **Clue 4: Geolocating the Attacker (Desktop)**
 In the fourth task (`Task 4: Restore evidence image`), I received a corrupted/scrambled image (`IMG_7783.jpg`, resolution `4032 x 3024`, `3.15 MB`) with instructions to rebuild it on a device capable of handling heavy processing without overheating. My initial hypothesis was to send the file back to the Workstation, assuming the task required the most powerful machine in the office. Upon verifying that the terminal was incompatible with that execution, I adjusted the approach and redirected the file to the **Desktop**. Processing via *Image Rebuilder* completed cleanly on that station and reconstructed the map, revealing that the attacker's origin was located in **Wareville** itself, confirming that the operation originated from within the target's own town.
 
-![Reconstructing the Wareville map on the Desktop](./assets/wareville_map.jpg)
+![Reconstructing the Wareville map on the Desktop](./assets/wareville_map.png)
 
 **Clue 5: Persistence via QR Code and IoT Network Containment (Mobile Phone)**
 The final piece of evidence consisted of a QR Code sticker placed next to the evidence file in the physical environment. I used the **mobile phone** camera to scan the code and identified a redirect to `qr.link/resolve`, displaying an unauthorized access alert and the `GB` signature across compromised machines. Subsequently, a final contact from the assistant indicated that the attacker still maintained control over devices connected to the local network. I performed a physical and logical triage of the office equipment to separate networked assets from isolated appliances and executed containment by disconnecting the **smart speaker**, the **thermostat**, and the **printer**, leaving only the coffee machine powered on since it lacked a network interface.
