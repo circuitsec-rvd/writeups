@@ -7,3 +7,4 @@ A collection of security write-ups showcasing my learning methodology, technical
 * [Day 01 — Who's Home? (Windows Account Auditing, Event Viewer DFIR & Containment)](./tryhackme/advent-of-cyber-2026/day-01-whos-home/)
 * [Day 02 — Key Under the Mat (Password Entropy, OSINT Profiling, Credential Stuffing & MFA)](./tryhackme/advent-of-cyber-2026/day-02-key-under-the-mat/)
 * [Day 03 — Gone Phishing (Social Engineering Levers, S.D.R. Triage Protocol & Live Inbox Analysis)](./tryhackme/advent-of-cyber-2026/day-03-gone-phishing/)
+* [Day 04 — /home/alone (Linux CLI Triage, Service Auditing & CGI Script Inspection)](./tryhackme/advent-of-cyber-2026/day-04-home-alone/)
