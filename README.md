@@ -10,6 +10,7 @@ A collection of security write-ups showcasing my learning methodology, technical
 * [Day 04 — /home/alone (Linux CLI Triage, Service Auditing & CGI Script Inspection)](./tryhackme/advent-of-cyber-2026/day-04-home-alone/)
 * [Day 05 — Open House (Passive OSINT, robots.txt Enumeration & PDF Metadata Analysis)](./tryhackme/advent-of-cyber-2026/day-05-open-house/)
 * [Day 06 — hLLM Alone (LLM Hallucinations, AI Phishing Triage, Guardrails & OT Scoping)](./tryhackme/advent-of-cyber-2026/day-06-hllm-alone/)
+* [Day 07 — Home (Page) Alone (Web Fundamentals, HTTP/DNS Request Lifecycle & Phishing Form Analysis)](./tryhackme/advent-of-cyber-2026/day-07-home-page-alone/)
 
 ## TryHackMe — Cypher Creek 2026 (Side Quests)? WHERE?
 > *Climbing Mt. Ransommit in private for now; full write-ups dropping in January 2027 once the event embargo lifts! 😄*
