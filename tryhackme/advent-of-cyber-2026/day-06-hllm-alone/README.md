@@ -20,7 +20,7 @@ The technical objectives for this investigation were:
 
 I started by launching **ELF** (*Everyday Language Friend*), a general-purpose LLM assistant, to observe how it handles basic text generation. Testing it with a prompt to draft a short out-of-office email for the Christmas period produced a natural, properly formatted corporate message in seconds.
 
-![ELF generating a sample out-of-office email](./assets/01_elf_generation_test.jpg)
+![ELF generating a sample out-of-office email](./assets/01_elf_generation_test.png)
 
 To examine the underlying mechanics, I queried ELF directly on what a token is and how next-token prediction works. ELF compared the behavior to smartphone autocomplete, explaining that it evaluates preceding context to predict the most statistically probable next word or subword fragment.
 
@@ -43,7 +43,7 @@ Next, I switched to **AIDE** (*AI Investigation and Detection Engine*), an assis
 
 Rather than pasting the raw email into the chat without instructions, I primed AIDE first with a clear task prompt (`"I will send you an email. Analyse whether it is phishing and explain why."`) and waited for confirmation before supplying the message text.
 
-![AIDE breaking down phishing indicators in the lure](./assets/04_aide_phishing_analysis.jpg)
+![AIDE breaking down phishing indicators in the lure](./assets/04_aide_phishing_analysis.png)
 
 Seeing AIDE break the email down into sender, link, and content immediately clicked with the **S.D.R.** (*Source, Destination, Request*) triage protocol I established in earlier Advent of Cyber investigations. Under S.D.R., if any single pillar fails inspection, the rule is **STOP** immediately and escalate straight to the **SOC** (`S.D.R. = STOP / SOC`):
 
@@ -61,7 +61,7 @@ Modern LLMs fundamentally change the economics of social engineering. Crafting p
 
 With the phishing vector understood, the next objective was protecting **Wareville Harbour** against follow-on attacks. This entire room was purely conversational with ELF and AIDE; there was no terminal, shell, or hardware console to execute commands on. Following a layered investigation methodology (**Scope -> Uncover Risks -> Build Plan**), I started by asking `"What is Wareville Harbour and how its system work?"`.
 
-![Scoping Wareville Harbour systems with AIDE](./assets/05_wareville_harbour_scoping.jpg)
+![Scoping Wareville Harbour systems with AIDE](./assets/05_wareville_harbour_scoping.png)
 
 AIDE mapped three primary systems supporting harbour operations:
 
