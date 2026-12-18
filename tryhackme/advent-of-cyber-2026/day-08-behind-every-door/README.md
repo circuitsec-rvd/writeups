@@ -85,11 +85,13 @@ Progress: 4751 / 4751 (100.00%)
 ```
 
 ![Gobuster directory enumeration results](assets/01-enum-gobuster-dir.png))
+
 *Figure 1 — Gobuster directory enumeration results identifying `/admin` (HTTP 301).*
 
 **Interpretation:** The server returned `301` for `/admin`, redirecting to `/admin/` (the *Staff Login* page confirmed in `img/04-enum-staff-login.png`). The paths `.hta`, `.htaccess`, `.htpasswd`, and `server-status` returned `403 Forbidden`, not allowing direct reading.
 
 ![Staff Login page](assets/04-enum-staff-login.png)
+
 *Figure 4 — Staff Login page accessed through the `/admin/` directory.*
 
 **Decision:** Access `/admin/` in the browser and, when presented with the authentication screen without credentials, perform a new scan searching for configuration files with the `.env` extension.
@@ -120,6 +122,7 @@ Progress: 9502 / 9502 (100.00%)
 ```
 
 ![Gobuster extension-aware enumeration](assets/02-enum-gobuster-env.png))
+
 *Figure 2 — Gobuster extension-aware enumeration identifying `config.env` (HTTP 200).*
 
 **Interpretation:** Adding the `env` extension doubled the number of requests (`4751` → `9502`) and revealed the `config.env` file with status `200 OK` and a size of `76` bytes.
@@ -136,11 +139,13 @@ CMS_PASSWORD=<REDACTED:password>
 ```
 
 ![Exposed config.env file contents](assets/03-expl-config-env.png)
+
 *Figure 3 — Contents of `config.env` exposing CMS credentials in plaintext.*
 
 These credentials were entered into the *Staff Login* form (`/admin/`), resulting in access to the *Staff Dashboard* (`img/05-foothold-staff-dashboard.png`), which displayed `3` drafts (*Drafts*), `128` published articles, and `1` pending review, in addition to the challenge flag `<REDACTED:flag>`.
 
 ![Authenticated Staff Dashboard](assets/05-foothold-staff-dashboard.png)
+
 *Figure 5 — Staff Dashboard accessed using the credentials exposed in `config.env`.*
 
 ## 7. Tested hypotheses and rabbit holes
@@ -176,11 +181,13 @@ These credentials were entered into the *Staff Login* form (`/admin/`), resultin
 - **What it shows:** The TryHackMe platform's *Your mission debrief* screen displaying the **Practice extension-aware enumeration** *Action point*, which recommends adding extensions such as `-x env, php, or txt` during `Gobuster` scans to identify sensitive files alongside directories.
 
 ![TryHackMe mission debrief action point](assets/06-debrief-action-points.png)
+
 *Figure 6 — TryHackMe debrief highlighting the "Practice extension-aware enumeration" action point.*
 
 - **Additional completion file:** `img/07-conclusao-day08.png` (the *Day 8 · Behind Every Door* completion screen, *8 of 24 rooms completed*).
 
 ![TryHackMe Day 8 completion screen](assets/07-conclusao-day08.png)
+
 *Figure 7 — TryHackMe completion screen for Day 8: Behind Every Door.*
 
 ## 10. Demonstrated impact and limitations
