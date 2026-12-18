@@ -84,7 +84,7 @@ server-status (Status: 403) [Size: 279]
 Progress: 4751 / 4751 (100.00%)
 ```
 
-![Gobuster directory enumeration results](assets/01-enum-gobuster-dir.png))
+![Gobuster directory enumeration results](assets/01-enum-gobuster-dir.png)
 
 *Figure 1 — Gobuster directory enumeration results identifying `/admin` (HTTP 301).*
 
@@ -121,7 +121,7 @@ server-status (Status: 403) [Size: 279]
 Progress: 9502 / 9502 (100.00%)
 ```
 
-![Gobuster extension-aware enumeration](assets/02-enum-gobuster-env.png))
+![Gobuster extension-aware enumeration](assets/02-enum-gobuster-env.png)
 
 *Figure 2 — Gobuster extension-aware enumeration identifying `config.env` (HTTP 200).*
 
